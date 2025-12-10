@@ -1,0 +1,5 @@
+{
+  "name": "IntelliPDF - AI Editor & Assistant",
+  "description": "A powerful PDF analysis and editing companion powered by Gemini 2.5. Upload documents, extract insights, chat with your PDF, and generate content seamlessly.",
+  "requestFramePermissions": []
+}
